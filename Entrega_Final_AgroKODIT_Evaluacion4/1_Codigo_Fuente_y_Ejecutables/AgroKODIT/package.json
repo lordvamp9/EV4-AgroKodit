@@ -1,0 +1,17 @@
+{
+  "name": "agrokodit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm start --prefix server",
+    "setup": "npm ci --prefix client && npm ci --prefix server",
+    "dev": "npm run dev --prefix client",
+    "server": "npm start --prefix server",
+    "build": "npm run build --prefix client",
+    "migrate": "npm run migrate --prefix server",
+    "demo": "npm run demo --prefix server",
+    "admin": "npm run admin --prefix server",
+    "test": "npm test --prefix server",
+    "test:integration": "npm run integration --prefix server"
+  }
+}

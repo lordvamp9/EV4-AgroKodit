@@ -1,0 +1,59 @@
+# ==============================================================================
+# AgroKODIT — Protección estricta de credenciales, secretos y artefactos locales
+# ==============================================================================
+
+# Variables de entorno y archivos de secretos (NUNCA subir)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+!**/.env*.example
+
+# Certificados TLS, llaves privadas y credenciales cloud
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+ca.pem
+**/ca.pem
+*credentials*.json
+*secret*.json
+service-account*.json
+
+# Respaldos de base de datos y datos locales
+*.dump
+*.sql.bak
+*.sqlite
+*.db
+.local/
+**/.local/
+.revision/
+**/.revision/
+
+# Plataformas cloud y despliegues locales
+.vercel/
+**/.vercel/
+
+# Dependencias y compilaciones
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+
+# Reportes de pruebas, logs y archivos temporales
+playwright-report/
+test-results/
+coverage/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip

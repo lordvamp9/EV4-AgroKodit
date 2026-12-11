@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "AgroKODIT · Gestión agrícola",
+  "short_name": "AgroKODIT",
+  "description": "Gestión agrícola de territorios, cuadrillas, jornadas y cosechas con trazabilidad.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "es-CL",
+  "theme_color": "#133c2d",
+  "background_color": "#133c2d",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

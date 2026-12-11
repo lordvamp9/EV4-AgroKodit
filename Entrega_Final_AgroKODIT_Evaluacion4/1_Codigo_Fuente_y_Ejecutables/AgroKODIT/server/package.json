@@ -1,0 +1,28 @@
+{
+  "name": "agrokodit-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "check:cloud": "node scripts/check-cloud.js",
+    "check:environment": "node scripts/check-environment.js",
+    "check:integration:cloud": "node scripts/check-integration-cloud.js",
+    "demo:cloud": "node scripts/demo-cloud.js",
+    "start": "node src/index.js",
+    "migrate": "node scripts/migrate.js",
+    "demo": "node scripts/bootstrap.js demo",
+    "admin": "node scripts/bootstrap.js admin",
+    "test": "node --test tests/domain.test.js",
+    "integration": "node --test tests/integration.test.js"
+  },
+  "dependencies": {
+    "aws4": "1.13.2",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  }
+}
